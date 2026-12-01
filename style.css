@@ -1,89 +1,109 @@
 #piano {
-    width: 1200px;
-    max-width: 100%;
-    margin: 100px auto 0;
-    text-align: center;
-    position: relative;
+    width: 1200px !important;
+    max-width: 100% !important;
+    margin: 100px auto 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    display: block !important;
+    box-sizing: border-box !important;
 }
 
-img {
-    display: block;
-    position: relative;
-    width: 1200px;
-	height: 500px;
-	left: 28px;
-	
+#piano img {
+    display: block !important;
+    position: relative !important;
+    width: 1200px !important;
+    height: 500px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    left: 28px !important;
+    border: none !important;
 }
 
-body {
-text-align: center;
-background-color: #7A6A58;
+#piano ol {
+    position: relative !important;
+    display: inline-block !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin-top: -250px !important;
+    margin-bottom: 0 !important;
+    white-space: nowrap !important;
+    vertical-align: top !important;
+    font-size: 0 !important;
+    line-height: normal !important;
+    border: none !important;
 }
 
-ol {
-position: relative;
-display: inline-block;
-margin-top: -250px;
+#piano #leftHand {
+    margin-right: -20px !important;
+    margin-left: 0 !important;
 }
 
-#leftHand {
-margin-right: -20px;
+#piano #rightHand {
+    margin-left: -20px !important;
+    margin-right: 0 !important;
 }
 
-#rightHand {
-margin-left: -20px;
+#piano ol li {
+    position: relative !important;
+    display: inline-block !important;
+    float: none !important;
+    box-sizing: content-box !important;
+    background-color: #FFFFF0 !important;
+    z-index: 1 !important;
+    padding: 220px 30px 100px !important;
+    border: 1px solid #ccc !important;
+    font-size: 20px !important;
+    line-height: normal !important;
+    margin: 0 !important;
+    border-radius: 0 0 7px 7px !important;
+    color: transparent !important;
+    box-shadow: -3px 7px 4px #2a2a2a !important;
+    list-style: none !important;
+    cursor: pointer !important;
 }
 
-#audio {
-z-index: -1;
-background-color: transparent;
+#piano ol li.white-key {
+    position: relative !important;
+    display: inline-block !important;
+    background-color: #FFFFF0 !important;
+    margin: 0 !important;
+    z-index: 1 !important;
 }
 
-li {
-position: relative;
-background-color: #FFFFF0;
-z-index: 1;
-padding: 220px 30px 100px;
-display: inline-block;
-border: 1px solid #ccc;
-font-size: 20px;
-margin-right: 0;
-margin-left: 0;
-border-radius: 0px 0px 7px 7px;
-color: transparent;
-box-shadow: -3px 7px 4px #2a2a2a;
+#piano ol li.white-key:active {
+    box-shadow: -1px 2px 3px #2a2a2a !important;
 }
 
-li:active {
-box-shadow: -1px 2px 3px #2a2a2a;
+#piano ol li.black-key {
+    position: absolute !important;
+    display: inline-block !important;
+    z-index: 2 !important;
+    background-color: #1d1d1d !important;
+    padding: 230px 12px 12px !important;
+    top: 0 !important;
+    margin-left: -31px !important;
+    box-shadow: none !important;
+    border-width: 0 6px 12px !important;
+    border-style: solid !important;
+    border-color: #000 !important;
+    border-bottom-color: #2a2a2a !important;
+    color: transparent !important;
 }
 
-.black-key {
-position: absolute;
-z-index: 2;
-background-color: #1d1d1d;
-padding: 230px 12px 12px;
-top: 0px;
-margin-left: -31px;
-box-shadow: none;
-border-width: 0px 6px 12px;
-border-color: #000;
-border-bottom-color: #2a2a2a;
+#piano ol li.black-key:active {
+    border-bottom-width: 8px !important;
+    box-shadow: none !important;
 }
 
-.black-key:active {
-border-bottom-width: 8px;
-box-shadow: none;
+#piano #C {
+    border-top-left-radius: 7px !important;
 }
 
-.white-key {
-margin: 0;
+#piano #B1 {
+    border-top-right-radius: 7px !important;
 }
 
-#C {
-border-top-left-radius: 7px;
-}
-
-#B1 {
-border-top-right-radius: 7px;
+#piano #audio {
+    display: none !important;
 }
